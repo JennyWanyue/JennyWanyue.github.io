@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Piano performances, competition recognition, chamber music, and ensemble experience of Wanyue (Jenny) Lin."
+    content="Piano performances, competition recognition, chamber music, ensemble experience, and pianism scholarship of Wanyue (Jenny) Lin."
   />
 
   <meta property="og:type" content="website" />
@@ -18,7 +18,7 @@
   />
   <meta
     property="og:description"
-    content="Solo recitals, competition recognition, chamber music, and orchestral performances."
+    content="Solo recitals, competition recognition, chamber music, orchestral performances, and pianism final essay."
   />
 
   <title>Piano &amp; Performance | Wanyue (Jenny) Lin</title>
@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 
-  <!-- Performance video links -->
+  <!-- Performance video links & essay showcase -->
   <style>
     .performance-video-link {
       display: inline-block;
@@ -40,6 +40,151 @@
 
     .performance-video-link:hover {
       opacity: 0.7;
+    }
+
+    .essay-card {
+      border: 1px solid currentColor;
+      border-color: rgba(0, 0, 0, 0.14);
+      border-radius: 16px;
+      padding: clamp(1.25rem, 3vw, 2.25rem);
+      background: rgba(255, 255, 255, 0.65);
+    }
+
+    .essay-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      align-items: center;
+      font-size: 0.85rem;
+      opacity: 0.75;
+      margin-bottom: 0.75rem;
+    }
+
+    .essay-card h3 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+      line-height: 1.25;
+    }
+
+    .essay-abstract {
+      margin: 0 0 1.25rem;
+      line-height: 1.7;
+      max-width: 72ch;
+    }
+
+    .essay-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      align-items: center;
+    }
+
+    .essay-panel {
+      margin-top: 1.25rem;
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .essay-panel iframe {
+      display: block;
+      width: 100%;
+      height: 76vh;
+      min-height: 500px;
+      border: 0;
+    }
+
+    .essay-reader {
+      display: grid;
+      grid-template-columns: 210px minmax(0, 1fr);
+      gap: 1.75rem;
+      padding: clamp(1.25rem, 3vw, 2rem);
+    }
+
+    .essay-toc {
+      position: sticky;
+      top: 5.5rem;
+      align-self: start;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .essay-toc strong {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.65;
+    }
+
+    .essay-toc a {
+      color: inherit;
+      text-decoration: none;
+      line-height: 1.35;
+    }
+
+    .essay-toc a:hover {
+      text-decoration: underline;
+    }
+
+    .essay-article {
+      max-width: 68ch;
+      line-height: 1.78;
+    }
+
+    .essay-article h4 {
+      margin: 1.75rem 0 0.6rem;
+      font-size: 1.15rem;
+    }
+
+    .essay-article h5 {
+      margin: 1.25rem 0 0.4rem;
+      font-size: 1rem;
+    }
+
+    .essay-article p {
+      margin: 0 0 0.95rem;
+    }
+
+    .essay-figure {
+      margin: 1.5rem 0;
+    }
+
+    .essay-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+    }
+
+    .essay-figure figcaption {
+      margin-top: 0.5rem;
+      font-size: 0.86rem;
+      opacity: 0.75;
+    }
+
+    .essay-citations {
+      padding-left: 1.25rem;
+      font-size: 0.9rem;
+      line-height: 1.65;
+    }
+
+    .essay-citations li {
+      margin-bottom: 0.45rem;
+      word-break: break-word;
+    }
+
+    @media (max-width: 820px) {
+      .essay-reader {
+        grid-template-columns: 1fr;
+      }
+
+      .essay-toc {
+        position: static;
+      }
     }
   </style>
 </head>
@@ -97,6 +242,7 @@
         >
           Piano
         </a>
+        <a href="piano.html#essay">Essay</a>
         <a href="index.html#contact">Contact</a>
       </nav>
 
@@ -144,6 +290,11 @@
 
           <a href="#performances" class="button primary">
             Selected performances
+            <span aria-hidden="true">↓</span>
+          </a>
+
+          <a href="#essay" class="button secondary">
+            Pianism essay
             <span aria-hidden="true">↓</span>
           </a>
 
@@ -291,10 +442,7 @@
         </div>
       </div>
 
-      <!-- =======================
-           GROUP 01 — SOLO PIANO
-           ======================= -->
-
+      <!-- GROUP 01 — SOLO PIANO -->
       <div class="performance-group">
 
         <div class="music-column-heading">
@@ -305,23 +453,14 @@
 
         <div class="performance-list">
 
-          <!-- May 11, 2025 — Senior Minor Recital -->
-
           <article class="performance-card">
-
             <div class="performance-date">
               <strong>May 11</strong>
               <span>2025</span>
             </div>
-
             <div class="performance-content">
-
-              <div class="performance-tag">
-                SOLO RECITAL
-              </div>
-
+              <div class="performance-tag">SOLO RECITAL</div>
               <h4>Senior Minor Recital</h4>
-
               <a
                 class="performance-video-link"
                 href="https://youtu.be/UwGxj7Z0oEM"
@@ -329,36 +468,20 @@
                 rel="noopener noreferrer"
                 aria-label="Watch Chopin Piano Concerto No. 1, First Movement, with String Quartet on YouTube"
               >
-                Watch: Chopin Concerto No. 1
-                (with String Quartet) ↗
+                Watch: Chopin Concerto No. 1 (with String Quartet) ↗
               </a>
-
             </div>
           </article>
 
-          <!-- Nov 12, 2024 — Concerto Competition -->
-
           <article class="performance-card">
-
             <div class="performance-date">
               <strong>Nov 12</strong>
               <span>2024</span>
             </div>
-
             <div class="performance-content">
-
-              <div class="performance-tag">
-                COMPETITION
-              </div>
-
-              <h4>
-                Chopin — Piano Concerto No. 1 in E minor
-              </h4>
-
-              <p>
-                Friends of Music Concerto &amp; Aria Competition
-              </p>
-
+              <div class="performance-tag">COMPETITION</div>
+              <h4>Chopin — Piano Concerto No. 1 in E minor</h4>
+              <p>Friends of Music Concerto &amp; Aria Competition</p>
               <a
                 class="performance-video-link"
                 href="https://youtu.be/WfhF5PD_Ygk"
@@ -368,41 +491,25 @@
               >
                 Watch Competition Performance ↗
               </a>
-
             </div>
           </article>
 
-          <!-- Nov 18, 2023 — Piano Division Recital -->
-
           <article class="performance-card">
-
             <div class="performance-date">
               <strong>Nov 18</strong>
               <span>2023</span>
             </div>
-
             <div class="performance-content">
-
-              <div class="performance-tag">
-                PIANO DIVISION RECITAL
-              </div>
-
-              <h4>
-                Rachmaninoff — Prelude in G minor
-              </h4>
-
+              <div class="performance-tag">PIANO DIVISION RECITAL</div>
+              <h4>Rachmaninoff — Prelude in G minor</h4>
               <p>Piano Division Recital</p>
-
             </div>
           </article>
 
         </div>
       </div>
 
-      <!-- =======================
-           GROUP 02 — CHAMBER MUSIC
-           ======================= -->
-
+      <!-- GROUP 02 — CHAMBER MUSIC -->
       <div class="performance-group">
 
         <div class="music-column-heading">
@@ -413,51 +520,27 @@
 
         <div class="performance-list">
 
-          <!-- Feb 3, 2023 — Spring Festival Gala -->
-
           <article class="performance-card">
-
             <div class="performance-date">
               <strong>Feb 3</strong>
               <span>2023</span>
             </div>
-
             <div class="performance-content">
-
-              <div class="performance-tag">
-                SPRING FESTIVAL GALA
-              </div>
-
-              <h4>
-                Vitali — Chaconne in G minor
-              </h4>
-
+              <div class="performance-tag">SPRING FESTIVAL GALA</div>
+              <h4>Vitali — Chaconne in G minor</h4>
               <p>For violin and piano</p>
-
             </div>
           </article>
 
-          <!-- Dec 4, 2022 — Chamber Music Recital -->
-
           <article class="performance-card">
-
             <div class="performance-date">
               <strong>Dec 4</strong>
               <span>2022</span>
             </div>
-
             <div class="performance-content">
-
-              <div class="performance-tag">
-                CHAMBER MUSIC DIVISION RECITAL
-              </div>
-
+              <div class="performance-tag">CHAMBER MUSIC DIVISION RECITAL</div>
               <h4>Suite pour quatuor</h4>
-
-              <p>
-                For piano, two violins, and cello
-              </p>
-
+              <p>For piano, two violins, and cello</p>
             </div>
           </article>
 
@@ -491,52 +574,207 @@
 
       <div class="ensemble-grid">
 
-        <!-- WashU Wind Ensemble -->
-
         <article class="ensemble-card">
-
           <div class="ensemble-visual" aria-hidden="true">
             <span>Ⅰ</span>
           </div>
-
           <div>
-
-            <div class="ensemble-category">
-              KEYBOARDIST / PIANIST
-            </div>
-
+            <div class="ensemble-category">KEYBOARDIST / PIANIST</div>
             <h3>WashU Wind Ensemble</h3>
-
             <p>Washington University in St. Louis</p>
-
             <time>Mar – Apr 2024</time>
-
           </div>
         </article>
 
-        <!-- WashU Symphony Orchestra -->
-
         <article class="ensemble-card">
-
           <div class="ensemble-visual" aria-hidden="true">
             <span>Ⅱ</span>
           </div>
-
           <div>
-
-            <div class="ensemble-category">
-              PIANIST / KEYBOARDIST
-            </div>
-
+            <div class="ensemble-category">PIANIST / KEYBOARDIST</div>
             <h3>WashU Symphony Orchestra</h3>
-
             <p>Washington University in St. Louis</p>
-
             <time>Sep 2022 – May 2023</time>
-
           </div>
         </article>
 
+      </div>
+
+    </section>
+
+    <!-- =========================
+         04 — FINAL ESSAY
+         ========================= -->
+
+    <section
+      class="section-block shell"
+      id="essay"
+      aria-labelledby="essay-heading"
+    >
+
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">
+            <span class="section-index" aria-hidden="true">04</span>
+            SCHOLARSHIP
+          </p>
+
+          <h2 id="essay-heading">
+            Pianism Final Essay
+          </h2>
+        </div>
+      </div>
+
+      <div class="essay-card">
+        <div class="essay-meta">
+          <span>Wanyue Lin</span>
+          <span>·</span>
+          <span>13 pages</span>
+          <span>·</span>
+          <span>24 sources</span>
+        </div>
+
+        <h3>
+          Chinese Pianism circa 2000: Lang Lang–Yundi Li Piano Duel and the Piano Craze
+        </h3>
+
+        <p class="essay-abstract">
+          Traces the cultural, educational, and economic forces behind China’s piano craze around 2000; compares the narratives, public personas, and Liszt B-minor Sonata interpretations of Lang Lang and Yundi Li; and examines what piano education should cultivate beyond prestige and measurable milestones.
+        </p>
+
+        <div class="essay-toolbar" role="group" aria-label="Essay display options">
+          <button
+            type="button"
+            class="button primary"
+            data-essay-mode="pdf"
+            aria-pressed="true"
+          >
+            PDF Preview
+          </button>
+          <button
+            type="button"
+            class="button secondary"
+            data-essay-mode="reader"
+            aria-pressed="false"
+          >
+            Web Reader
+          </button>
+          <a
+            class="button secondary"
+            href="assets/pianism-final-essay.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open PDF ↗
+          </a>
+          <a
+            class="button secondary"
+            href="assets/pianism-final-essay.pdf"
+            download="Wanyue-Lin-Pianism-Final-Essay.pdf"
+          >
+            Download
+          </a>
+        </div>
+      </div>
+
+      <!-- PDF Preview -->
+      <div id="essay-pdf-view" class="essay-panel">
+        <iframe
+          src="assets/pianism-final-essay.pdf#view=FitH"
+          title="Chinese Pianism circa 2000 Final Essay PDF"
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <!-- Web Reader -->
+      <div id="essay-reader-view" class="essay-panel" hidden>
+        <div class="essay-reader">
+          <nav class="essay-toc" aria-label="Essay sections">
+            <strong>Contents</strong>
+            <a href="#essay-1">1. Introduction</a>
+            <a href="#essay-2">2. What Drove the Craze?</a>
+            <a href="#essay-3">3. Lang Lang &amp; Yundi Li</a>
+            <a href="#essay-4">4. Beyond the Craze</a>
+            <a href="#essay-5">5. Conclusion</a>
+            <a href="#essay-works">Works Cited</a>
+          </nav>
+
+          <article class="essay-article">
+            <section id="essay-1">
+              <h4>1. Introduction</h4>
+              <p>
+                I began learning the piano when I was two, before my feet could reach the pedals. Framed by the rise of Lang Lang in 1999 and Yundi Li in 2000, this essay examines Chinese pianism circa 2000, the twin icons’ contrasting careers, and the recent contraction of the piano market.
+              </p>
+
+              <figure class="essay-figure">
+                <img
+                  src="assets/fig1-piano-production.png"
+                  alt="China's Annual Piano Production (2000-2010) and Key Cultural Milestones"
+                  loading="lazy"
+                />
+                <figcaption>
+                  Figure 1: China’s Annual Piano Production (2000–2010) and Key Cultural Milestones in the Lang Lang–Yundi Li Dualism.
+                </figcaption>
+              </figure>
+            </section>
+
+            <section id="essay-2">
+              <h4>2. What Drove China’s Piano Craze?</h4>
+              <h5>2.1 Confucian Self-Cultivation and Cultural Ideals</h5>
+              <p>
+                Connects Western classical music’s reception to modernization, Confucian ideals of discipline and filial piety, and social/moral cultivation.
+              </p>
+              <h5>2.2 Educational Pathways and Career Prospects</h5>
+              <p>
+                Traces primary-school hobbies and <em>kaoji</em> exams, secondary-school and conservatory crossroads, and university/teaching career incentives.
+              </p>
+            </section>
+
+            <section id="essay-3">
+              <h4>3. Lang Lang and Yundi Li: Twin Stars in Contrast</h4>
+              <h5>3.1 Storytelling Chinese Musical Upbringing</h5>
+              <p>
+                Compares memoirs, interviews, and overseas training at Curtis and Hanover.
+              </p>
+              <h5>3.2 Restraint and Display</h5>
+              <p>
+                Situates both pianists within classical dualisms as well as <em>wen</em> and <em>wu</em> aesthetics and celebrity culture.
+              </p>
+              <h5>3.3 Listening Beyond Cultural Labels</h5>
+              <p>
+                Contrasts their approaches to Liszt’s Piano Sonata in B Minor, S. 178, around the harmonic transition (mm. 385–412).
+              </p>
+            </section>
+
+            <section id="essay-4">
+              <h4>4. Beyond the Craze: Rethinking Piano Education</h4>
+              <p>
+                Addresses falling production and grading numbers, demographic and housing shifts, 2024 admissions changes, and pedagogical goals beyond competition metrics.
+              </p>
+            </section>
+
+            <section id="essay-5">
+              <h4>5. Conclusion: Redefining Musical Success</h4>
+              <p>
+                Argues for piano study centered on musical understanding, independent judgment, and lifelong joy rather than prestige alone.
+              </p>
+            </section>
+
+            <section id="essay-works">
+              <h4>Works Cited</h4>
+              <ol class="essay-citations">
+                <li>Becker, Jasper. “Rhapsody in Red.” <em>The Independent</em>, 30 Oct. 2004.</li>
+                <li>Huang, Hao. “Why Chinese People Play Western Classical Music.” <em>IJME</em>, 2012.</li>
+                <li>Bai, Bing. “Piano Learning in the Context of Schooling during China’s ‘Piano Craze’ and Beyond.” <em>Music Education Research</em>, 2021.</li>
+                <li>Lang Lang and David Ritz. <em>Journey of a Thousand Miles: My Story</em>. Spiegel &amp; Grau, 2008.</li>
+                <li>Midgette, Anne. “A Classic Contrast (Or So It Seems).” <em>The Washington Post</em>, 14 Mar. 2008.</li>
+              </ol>
+              <p class="essay-abstract">
+                Full 24-entry bibliography is included in the downloadable PDF.
+              </p>
+            </section>
+          </article>
+        </div>
       </div>
 
     </section>
@@ -587,7 +825,7 @@
       </span>
 
       <span>
-        Music &amp; performance · Last updated Nov 2026
+        Music &amp; performance · Last updated Dec 2026
       </span>
 
       <a href="#top">
@@ -606,6 +844,34 @@
     aria-atomic="true"
     id="toast"
   ></div>
+
+  <script>
+    (() => {
+      const section = document.getElementById("essay");
+      if (!section) return;
+
+      const buttons = section.querySelectorAll("[data-essay-mode]");
+      const views = {
+        pdf: document.getElementById("essay-pdf-view"),
+        reader: document.getElementById("essay-reader-view"),
+      };
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const mode = btn.getAttribute("data-essay-mode");
+          Object.entries(views).forEach(([key, el]) => {
+            if (el) el.hidden = key !== mode;
+          });
+          buttons.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute("aria-pressed", String(active));
+            b.classList.toggle("primary", active);
+            b.classList.toggle("secondary", !active);
+          });
+        });
+      });
+    })();
+  </script>
 
 </body>
 </html>
